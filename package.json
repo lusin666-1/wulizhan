@@ -1,0 +1,18 @@
+{
+  "name": "physical-station-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "description": "物理站检查工单：Playwright 登录筛选、详情结构化抽取",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "pw:install": "npx playwright install chromium",
+    "pw:codegen": "npx playwright codegen"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}
